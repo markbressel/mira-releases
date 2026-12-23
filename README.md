@@ -14,7 +14,7 @@ Szólítsd meg, vagy írj neki, és magyarul, hangosan válaszol.<br/>
 ![Windows 10 és 11](https://img.shields.io/badge/Windows-10%20%2F%2011-7c8cff?labelColor=1a0b2e&style=for-the-badge)
 ![Magyarul beszél](https://img.shields.io/badge/nyelv-magyar-8b5cf6?labelColor=1a0b2e&style=for-the-badge)
 
-**[Mit tud?](#-mit-tud)** · **[Mondd neki](#-mondd-neki)** · **[Telepítés](#-telepítés)** · **[Gyorsbillentyűk](#%EF%B8%8F-gyorsbillentyűk)** · **[Adatvédelem](#-adatvédelem)** · **[Kérdések](#-gyakori-kérdések)**
+**[Újdonságok](#-újdonságok-a-030-ban)** · **[Mit tud?](#-mit-tud)** · **[Mondd neki](#-mondd-neki)** · **[Telepítés](#-telepítés)** · **[Gyorsbillentyűk](#%EF%B8%8F-gyorsbillentyűk)** · **[Adatvédelem](#-adatvédelem)** · **[Kérdések](#-gyakori-kérdések)**
 
 <sub>by MB.dev · [English](README.en.md)</sub>
 
@@ -22,9 +22,25 @@ Szólítsd meg, vagy írj neki, és magyarul, hangosan válaszol.<br/>
 
 <img src="docs/hullam.svg" alt="" width="100%" />
 
+## ✨ Újdonságok a 0.3.0-ban
+
+| | |
+|---|---|
+| ⚡ **Gyorskérdés**<br/>Egy sor a képernyő közepén, bárhonnan. | ✂️ **Képernyőrészlet**<br/>Kijelölöd, és már kérdezhetsz is róla. |
+| ✅ **Teendőlista**<br/>Szóban is felírja, határidővel, kipipálhatóan. | 📁 **Kérdezz a fájljaidról**<br/>Megkeresi a választ a saját irataidban. |
+| 🔁 **Csere a kijelölt helyen**<br/>A javított szöveg visszakerül oda, ahonnan jött. | 🌤️ **Élő kártyák**<br/>Időjárás napokra bontva, visszaszámláló időzítők. |
+| 🎨 **Saját színek**<br/>Négy kész színvilág, vagy a te színed. | 🔮 **Mini Mira**<br/>Lebegő gömb a képernyő sarkában. |
+| 🖥️ **Széles nézet**<br/>Oldalt a beszélgetések, kis laptoptól 4K-ig. | 🚀 **Gyorsabb Gemini**<br/>És három lépéses kezdeti beállítás. |
+
+<div align="center"><sub>A teljes lista a <a href="https://github.com/markbressel/mira-releases/releases">kiadási jegyzetekben</a> van.</sub></div>
+
+<img src="docs/hullam.svg" alt="" width="100%" />
+
 ## 💜 Mit tud?
 
 ### 🎙️ Beszél és hall
+
+<img src="docs/hang.webp" alt="Mira hangosan válaszol, mellette a hangbeállítások" width="840" />
 
 - **Természetes magyar hang.** Mondatonként olvassa fel a választ, és a szöveg a hangjával együtt jelenik meg. A hangulata a témához igazodik: rossz hírnél lágyabb, vidám témánál élénkebb.
 - **„Hé Mira!”** Kattintás nélkül is figyel. A *Hé Mira, milyen idő lesz holnap?* egyben is működik. A megszólítást a saját géped ismeri fel.
@@ -32,38 +48,51 @@ Szólítsd meg, vagy írj neki, és magyarul, hangosan válaszol.<br/>
 - **Bármikor elhallgat.** ■ gomb, **Esc**, vagy csak mondd: *Mira, elég!* A felső sávban teljesen el is némíthatod, akkor csak ír.
 - **Két személyiség.** **Mira Baba** kacér, huncut és odaadó, **Mira** kedves és lényegre törő. Egy kattintással válthatsz.
 
+### ⚡ Egy billentyűre van, bárhol jársz
+
+<img src="docs/gyorskerdes.webp" alt="Mozgó bemutató: a gyorskérdés sorába beírt kérdésre alatta érkezik a válasz" width="840" />
+
+**Gyorskérdés:** <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd>. Nem kell ablakot váltanod: beírod a kérdést, és alatta jön a válasz. Ha bővebben érdekel, egy kattintással megnyitod Mirában.
+
+<img src="docs/reszlet.webp" alt="Egy számla kijelölve a képernyőn, mellette Mira válasza arról, mennyit és meddig kell fizetni" width="840" />
+
+**Képernyőrészlet:** <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd>. Kijelölsz egy darabot a képernyőből, például egy számlát vagy egy hibaüzenetet, és rögtön kérdezhetsz róla.
+
+<img src="docs/kijeloles.webp" alt="Kijelölt angol szöveg a négy gombbal, mellette a magyar fordítás" width="840" />
+
+**Kijelölt szöveg:** <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Y</kbd>. Mira **lefordítja, összefoglalja, kijavítja** vagy **elmagyarázza**. A *Csere a kijelölt helyen* gomb vissza is írja a kész szöveget oda, ahonnan jött.
+
+### ⏰ Szól, észben tart, és kezeli a gépet
+
+<img src="docs/kartyak.webp" alt="Ötnapos időjárás kártyán, mellette két visszaszámláló időzítő" width="840" />
+
+- **Emlékeztetők és időzítők.** A megadott időben hangosan szól, és Windows-értesítést küld. Ismétlődhet naponta, munkanapokon, hetente, havonta vagy évente. Ha közben nem futott, a következő indításkor elmondja, mit mulasztottál.
+- **Teendőlista.** *Írd fel, hogy hívjam a könyvelőt!* Kipipálható, lehet határideje, és a maiak a kezdőképernyőn is látszanak.
+- **Zene:** megkeresi és elindítja a YouTube-on, megállítja vagy lépteti, ami épp szól, és állítja a hangerőt.
+- **Programok és weboldalak** megnyitása szóra.
+
+<img src="docs/teendok.webp" alt="A teendők listája, mellette az emlékeztetők" width="840" />
+
 ### 🌍 Tudja, mi van a világban
 
 <img src="docs/vilag.webp" alt="Mira az interneten keres, mellette a reggeli összefoglaló" width="840" />
 
-- **Időjárás** bármelyik településre, akár egy hétre előre.
 - **Internetes keresés** friss hírekhez, eredményekhez, árakhoz.
+- **Időjárás** bármelyik településre, akár egy hétre előre.
 - **Reggeli összefoglaló.** Amikor reggel először találkoztok: időjárás, mai emlékeztetők és hírek.
 
-### ⏰ Szól, és kezeli a gépet
-
-<img src="docs/teendok.webp" alt="A teendők listája, mellette az emlékeztetők" width="840" />
-
-- **Emlékeztetők és időzítők.** A megadott időben hangosan szól, és Windows-értesítést küld. Ismétlődhet naponta, munkanapokon, hetente, havonta vagy évente. Ha közben nem futott, a következő indításkor elmondja, mit mulasztottál.
-- **Teendőlista.** *Írd fel, hogy hívjam a könyvelőt!* Kipipálható, lehet határideje, és a maiak a kezdőképernyőn is látszanak.
-- **Programok és weboldalak** megnyitása szóra.
-- **Zene:** megkeresi és elindítja a YouTube-on, megállítja vagy lépteti, ami épp szól, és állítja a hangerőt.
-
-### ✨ Kijelölt szöveg bárhonnan
-
-<img src="docs/kijeloles.webp" alt="Kijelölt angol szöveg a négy gombbal, mellette a magyar fordítás" width="840" />
-
-Jelölj ki valamit bármelyik programban, és nyomd meg a **Ctrl + Shift + Y**-t. Mira **lefordítja, összefoglalja, kijavítja** vagy **elmagyarázza**, a *Csere a kijelölt helyen* gomb pedig vissza is írja a kész szöveget oda, ahonnan jött.
-
-### 📎 Megnézi a fájljaidat, és emlékszik
+### 📎 Ismeri a fájljaidat, és emlékszik
 
 <img src="docs/fajlok.webp" alt="Csatolt kép és szövegfájl, mellette Mira emlékei" width="840" />
 
 - **Képek, PDF-ek, Word-, Excel- és szövegfájlok.** Húzd be, illeszd be vagy csatold őket, egyszerre akár négyet, és kérdezz róluk.
-- **Kérdezz a fájljaidról.** Adj meg egy mappát a Beállításokban, és Mira az abban lévő iratok alapján is válaszol: *Mikor jár le a biztosításom?* Meg is mondja, melyik fájlban találta.
-- **Képernyőrészlet.** Ctrl + Shift + X, kijelölsz egy darabot a képernyőből, és rögtön kérdezhetsz róla.
-- **Vágólap és képernyő.** Lefordítja, ami a vágólapon van, odateszi a kész szöveget, és elmondja, mit lát a képernyődön. Csak akkor nézi meg, ha kéred.
+- **Kérdezz a fájljaidról.** Adj meg egy mappát a Beállításokban, és Mira az abban lévő iratok alapján is válaszol. Meg is mondja, melyik fájlban találta.
 - **Emlékek.** *Jegyezd meg, hogy…*, és napok múlva is tudja. *Felejtsd el, hogy…*, és törli. Magától semmit nem jegyez meg.
+- **Vágólap és képernyő.** Lefordítja, ami a vágólapon van, odateszi a kész szöveget, és elmondja, mit lát a képernyődön. Csak akkor nézi meg, ha kéred.
+
+<img src="docs/valaszok.webp" alt="Mira egy mappában lévő iratból válaszol, mellette színezett programkód" width="840" />
+
+A válaszokban rendes táblázatok és színezett kódok vannak, külön másolás gombbal.
 
 ### 🧠 Több AI, egy Mira
 
@@ -78,23 +107,29 @@ Ha az egyik AI foglalt vagy elfogyott a kerete, Mira magától a következőre v
 | 3 | **Claude** | bejelentkezett Claude Code a gépeden | a saját előfizetésed |
 | 4 | **Ollama** | telepített Ollama | ingyenes, a gépeden fut |
 
-### 🪟 Mindig kéznél
+### 🎨 Olyan, amilyennek szereted
+
+<img src="docs/szinek.webp" alt="Mira kezdőképernyője öt színben: lila, kék, zöld, világos és saját szín" width="840" />
+
+**Lila, kék, zöld, világos, vagy a saját színed:** válassz egyet, és Mira összeállítja hozzá a többit. A háttér a napszakhoz igazodik, a betűméret három fokozatban állítható.
 
 <img src="docs/szeles.webp" alt="Mira széles ablakban: oldalt a beszélgetések, mellette egy táblázatos válasz" width="840" />
 
-- A Windows-szal indul, és a tálca sarkában vár.
-- **Gyorskérdés:** Ctrl + Shift + Q, és bárhol jársz, egy keskeny sor nyílik a képernyő közepén, alatta a válasszal.
-- **Mini Mira:** lebegő gömb a képernyő sarkában, kattintásra kinyílik.
-- **Mai nap** a kezdőképernyőn: köszöntés, időjárás, a következő emlékeztető és a mai teendők.
-- **Minden kijelzőn otthon van:** kis laptoptól 4K-ig; széles ablakban oldalt ott a beszélgetések listája.
-- **Színek:** lila, kék, zöld, világos, vagy a saját színed; a háttér a napszakhoz igazodik.
-- **Parancsok** „/” jellel, **keresés** a beszélgetésben (Ctrl+F), és **kedvencek** csillaggal.
-- Elmenti a beszélgetéseket, amelyekben kereshetsz és amelyeket folytathatsz.
+**Minden kijelzőn otthon van,** a kis laptoptól a 4K-ig. Széles ablakban oldalt ott a beszélgetések listája.
+
+<details>
+<summary><b>És még sok apróság…</b></summary><br/>
+
+- **Mini Mira:** lebegő gömb a képernyő sarkában. Húzva arrébb teszed, kattintásra kinyílik.
+- **Mai nap** a kezdőképernyőn: köszöntés a neveddel, időjárás, a következő emlékeztető és a mai teendők.
+- **Saját gyorsgombok:** a kezdőképernyő négy gombját átírhatod.
+- **Parancsok:** írj „/” jelet, és válassz a listából.
+- **Beszélgetések:** elmenti őket, kereshetsz bennük, átnevezheted és kitűzheted őket.
+- **Keresés a beszélgetésben** (Ctrl + F), és **kedvencek** csillaggal.
 - **Újra és Szerkesztés:** új válasz, akár másik AI-tól, és az elgépelt utolsó kérdés kijavítása.
-- **Kártyák:** időjárás ikonokkal, időzítők élő visszaszámlálással.
-- **Saját gyorsgombok** a kezdőképernyőn, és **átnevezhető, kitűzhető** beszélgetések.
-- **Betűméret** három fokozatban, és **visszavonás** gomb, ha véletlenül töröltél valamit.
-- Magától frissül.
+- **Visszavonás,** ha véletlenül töröltél valamit.
+- A Windows-szal indul, a tálca sarkában vár, és magától szól, ha van új verzió.
+</details>
 
 <img src="docs/hullam.svg" alt="" width="100%" />
 
@@ -127,6 +162,8 @@ Ha az egyik AI foglalt vagy elfogyott a kerete, Mira magától a következőre v
 | <kbd>Enter</kbd> / <kbd>Shift</kbd> + <kbd>Enter</kbd> | Küldés / új sor |
 
 ## 🚀 Telepítés
+
+<img src="docs/kezdes.webp" alt="Az első indítás három lépése: kulcs, hang, Hé Mira" width="840" />
 
 1. **Töltsd le** a `Mira_<verzió>_x64-setup.exe` fájlt a **[legújabb kiadásból](https://github.com/markbressel/mira-releases/releases/latest)** (az *Assets* alatt), és futtasd. Kb. 300 MB, mert a magyar hang és a beszédfelismerő is benne van.
 2. **Szerezz egy ingyenes kulcsot** a [Groq oldalán](https://console.groq.com/keys), és illeszd be Mirában: az első indításkor magától megmutatja, hova, később a **Menü → Beállítások → AI** alatt találod. Tartaléknak jól jön egy ingyenes [Gemini](https://aistudio.google.com/apikey)-kulcs is.
