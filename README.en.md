@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/hero.webp" alt="Mira: purple voice waves, the small floating mode and two Mira windows" width="840" />
+<img src="docs/hero.webp" alt="Mira: purple voice waves, the floating Mini Mira, the quick question bar and two Mira windows" width="840" />
 
 ### A personal AI assistant for Windows that talks, listens and remembers
 
@@ -42,9 +42,10 @@ Call her name or type, and she answers out loud, in Hungarian.<br/>
 
 ### ⏰ Reminds you and runs your PC
 
-<img src="docs/teendok.webp" alt="The list of reminders, next to starting music and setting the volume" width="840" />
+<img src="docs/teendok.webp" alt="The to-do list, next to the reminders" width="840" />
 
 - **Reminders and timers.** She speaks up on time and sends a Windows notification. They can repeat daily, on weekdays, weekly, monthly or yearly. If she wasn't running, she tells you what you missed at the next start.
+- **To-do list.** *Írd fel, hogy hívjam a könyvelőt!* (write down: call the accountant). Tick things off, give them a due date; today's items are on the home screen.
 - **Opens programs and websites** when you ask.
 - **Music:** finds and plays it on YouTube, pauses or skips whatever is playing, and sets the volume.
 
@@ -52,13 +53,15 @@ Call her name or type, and she answers out loud, in Hungarian.<br/>
 
 <img src="docs/kijeloles.webp" alt="Selected English text with the four buttons, next to its Hungarian translation" width="840" />
 
-Select something in any program and press **Ctrl + Shift + Y**. Mira **translates, summarises, corrects** or **explains** it, and the *Másolás* (copy) button takes the result back.
+Select something in any program and press **Ctrl + Shift + Y**. Mira **translates, summarises, corrects** or **explains** it, and the *Csere a kijelölt helyen* (replace) button writes the result back where it came from.
 
 ### 📎 Reads your files, and remembers
 
 <img src="docs/fajlok.webp" alt="An attached picture and text file, next to Mira's memories" width="840" />
 
-- **Pictures, PDFs, text files.** Drop, paste or attach up to four at a time and ask about them.
+- **Pictures, PDFs, Word, Excel and text files.** Drop, paste or attach up to four at a time and ask about them.
+- **Ask about your files.** Choose a folder in Settings and Mira also answers from the documents in it: *Mikor jár le a biztosításom?* (when does my insurance expire?). She tells you which file she found it in.
+- **Screen snippet.** Ctrl + Shift + X, select part of your screen and ask about it right away.
 - **Clipboard and screen.** She translates what's on the clipboard, puts finished text back on it, and tells you what she sees on your screen. She only looks when you ask.
 - **Memories.** *Jegyezd meg, hogy…* ("remember that…") and she still knows days later. *Felejtsd el, hogy…* deletes it. She never saves anything as a memory on her own.
 
@@ -77,9 +80,20 @@ If one AI is busy or out of quota, Mira switches to the next one by herself. You
 
 ### 🪟 Always at hand
 
+<img src="docs/szeles.webp" alt="Mira in a wide window: conversations on the side, an answer with a table next to them" width="840" />
+
 - Starts with Windows and waits in the tray.
-- **Mini mode:** a small floating wave bar in the corner of the screen.
+- **Quick question:** Ctrl + Shift + Q opens a slim bar in the middle of the screen from anywhere, with the answer below it.
+- **Mini Mira:** a floating orb in the corner of the screen; click it to open her.
+- **Today** on the home screen: a greeting, the weather, your next reminder and today's to-dos.
+- **At home on every display,** from small laptops to 4K; in a wide window your conversations are listed on the side.
+- **Colours:** purple, blue, green, light, or your own; the background follows the time of day.
+- **Commands** with "/", **search** in the conversation (Ctrl+F), and starred **favourites**.
 - Saves your conversations, so you can search and continue them.
+- **Retry and edit:** ask for a new answer, even from another AI, or fix a typo in your last question.
+- **Cards:** weather with icons, timers with a live countdown.
+- **Your own quick buttons** on the home screen, and conversations you can **rename and pin**.
+- Three **text sizes**, and an **undo** button if you delete something by accident.
 - Updates herself.
 
 <img src="docs/hullam.svg" alt="" width="100%" />
@@ -94,6 +108,8 @@ Mira speaks Hungarian, so talk to her in Hungarian:
 | 🔎 Fresh info | *Keress rá, ki nyerte a tegnapi meccset!* |
 | ⏲️ A timer | *Szólj 20 perc múlva, hogy vegyem ki a pizzát!* |
 | 🔁 A repeating reminder | *Minden hétfőn 8-kor szólj, hogy vigyem ki a kukát!* |
+| ✅ A to-do | *Írd fel holnapra, hogy hívjam a könyvelőt!* |
+| 📁 Your files | *Mennyi volt a tavalyi villanyszámla?* |
 | 🎵 Music | *Tegyél be egy kis jazzt!* |
 | 🚀 A program | *Nyisd meg a Chrome-ot!* |
 | 🔊 Volume | *Halkítsd le 30-ra!* |
@@ -107,14 +123,16 @@ Mira speaks Hungarian, so talk to her in Hungarian:
 |---|---|
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd> | Brings Mira up from anywhere |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Y</kbd> | Hands the selected text to Mira |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> | Screen snippet: select something and ask about it |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd> | Quick question in the middle of the screen |
 | <kbd>Esc</kbd> | Silences her, stops the answer |
 | <kbd>Enter</kbd> / <kbd>Shift</kbd> + <kbd>Enter</kbd> | Send / new line |
 
 ## 🚀 Install
 
 1. **Download** `Mira_<version>_x64-setup.exe` from the **[latest release](https://github.com/markbressel/mira-releases/releases/latest)** (under *Assets*) and run it. It is about 300 MB because the voice and the speech recognition are included.
-2. **Get a free key** from [Groq](https://console.groq.com/keys) and paste it in Mira under **Menü → Beállítások** (Settings). A free [Gemini](https://aistudio.google.com/apikey) key is a good backup.
-3. **Pick your microphone and speaker** in the same place, under *Hang* (Sound). *Mikrofon próba* shows what Mira understands.
+2. **Get a free key** from [Groq](https://console.groq.com/keys) and paste it in Mira: she shows you where on the first start, later it is under **Menü → Beállítások → AI** (Settings). A free [Gemini](https://aistudio.google.com/apikey) key is a good backup.
+3. **Pick your microphone and speaker** under *Hang* (Sound). *Mikrofon próba* shows what Mira understands.
 4. **Say "Hé Mira!"** 💜
 
 > [!NOTE]
@@ -129,10 +147,11 @@ Mira speaks Hungarian, so talk to her in Hungarian:
 | What | Where it goes |
 |---|---|
 | Listening for "Hé Mira" | Runs only on your PC, room audio never leaves it |
-| Memories, conversations, reminders | Files on your PC (`E:\Mira\adatok` if that folder exists, otherwise Mira's app data folder) |
+| Memories, conversations, reminders, to-dos | Files on your PC (`E:\Mira\adatok` if that folder exists, otherwise Mira's app data folder) |
 | AI keys | Encrypted in the Windows Credential Manager |
 | Your questions, the text of attached files and the memories | The AI that answers; Ollama runs on your PC |
 | What you say into the mic | Groq, to be transcribed; without a Groq key it stays on your PC |
+| Files in the folder you choose | The text read from them stays on your PC; only the passages found for your question go to the AI that answers |
 | Pictures and screenshots | Gemini or Groq, and only when you ask |
 | Weather, search | The place name goes to Open-Meteo, searches to Groq or Gemini |
 | Updates | Mira checks GitHub for new versions |
